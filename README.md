@@ -76,6 +76,12 @@ Multiple machine learning models were tested to determine the best performing ap
 
 
 
+\##The colab link for the codebase is below:
+
+https://colab.research.google.com/drive/1lTpqyyxaDqAx5nZGcxt2lDz0krTzCoo3#scrollTo=Q3NEK-EgiCs6
+
+
+
 \## Author
 
 Phil Collins Onyango
